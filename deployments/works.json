@@ -1,0 +1,27 @@
+{
+  "q-day-and-your-keys": {
+    "workId": "1",
+    "contentHash": "0x99646b3e17365a563ac8e980fb51142563cc998bc85b411159f0273ca6281723",
+    "publisher": "0x186F5Ffd90A9b2c27f72DF9fC89EEe7dF9F9b3e4"
+  },
+  "harvest-now-forge-later": {
+    "workId": "2",
+    "contentHash": "0xa1c6c98c773b3b87a825e7e9e10aed896ca496b3ad00e9f51c7728f2074d39dd",
+    "publisher": "0x186F5Ffd90A9b2c27f72DF9fC89EEe7dF9F9b3e4"
+  },
+  "paying-machines": {
+    "workId": "3",
+    "contentHash": "0xb9258c2629c21093ce1268bf266284cacf7ba0fc67d3f690dcc9622141de62cf",
+    "publisher": "0x186F5Ffd90A9b2c27f72DF9fC89EEe7dF9F9b3e4"
+  },
+  "who-licensed-this": {
+    "workId": "4",
+    "contentHash": "0xe1c1a41c1d6bd06df5fa2475dad90106fa201f0269208f6987cd9d1fbefa5165",
+    "publisher": "0x186F5Ffd90A9b2c27f72DF9fC89EEe7dF9F9b3e4"
+  },
+  "premium-market-dataset": {
+    "workId": "5",
+    "contentHash": "0x306affeb6b4ae25741c0cd53f59b686b9e5742a5e0f2ba12bbc8291f47917f8d",
+    "publisher": "0xCb3a47FBC9be4681D1C452458454B01b855E6D9B"
+  }
+}

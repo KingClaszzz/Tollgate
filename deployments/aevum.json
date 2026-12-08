@@ -1,0 +1,24 @@
+{
+  "chainId": 44005,
+  "rpc": "https://rpc-test.qday.info",
+  "explorer": "https://explorer-test.qday.info",
+  "token": "0x456569838f1d43009A91ebA4263147Afd7233483",
+  "contracts": {
+    "MlDsa65Verifier": {
+      "address": "0xffb0987c67e8d70bd98941c9fff2c9bc02f2b125",
+      "tx": "0xaadb549e4a7124ee1b2292472d5656e9c1aea2c0b1e3ed0d676cb9fea12d0576",
+      "block": 5159070
+    },
+    "TollgateWorks": {
+      "address": "0xbdd3b3dcc124951dab5ae5c0474f8729a7c2eb7b",
+      "tx": "0x2a1630227d9932086ba5a8c15c7d72a28e430498dcc2aa4d957eefae8726ef6a",
+      "block": 5159072
+    },
+    "Tollgate": {
+      "address": "0xa6178d544c0bb5da0e04f7595234c1be8ae71048",
+      "tx": "0x2ae14d73247e3499b551b2a0b52962c601f0e18eed983d24f6ac3d44687f904c",
+      "block": 5159074
+    }
+  },
+  "deployBlock": 5159070
+}

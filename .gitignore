@@ -1,0 +1,13 @@
+node_modules/
+contracts/out/
+contracts/cache/
+contracts/broadcast/*/31337/
+.env
+.env.*
+!.env.example
+.secrets/
+.next/
+*.log
+.vercel
+contracts/broadcast/**/*.lock
+*.tsbuildinfo

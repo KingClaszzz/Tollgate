@@ -1,0 +1,291 @@
+[
+  {
+    "label": "fund publisher with 0.4 tQDAY",
+    "hash": "0xc210cb0c0b33d32ba0069d12cc605bc2b71b30408db47855f82317f3f09860f7",
+    "block": "5159553",
+    "status": "success",
+    "gasUsed": "21000",
+    "at": "2026-12-08T02:06:05.662Z"
+  },
+  {
+    "label": "fund rogue_publisher with 0.1 tQDAY",
+    "hash": "0x2bcfe60e800b60a6c31f73661b5ec7d257546f04d23a3b3c2f72be561e0491a8",
+    "block": "5159558",
+    "status": "success",
+    "gasUsed": "21000",
+    "at": "2026-12-08T02:06:10.154Z"
+  },
+  {
+    "label": "fund licensee with 0.2 tQDAY",
+    "hash": "0x31c34d54f91ee8ca15cca423a681f7e641ccc2d67715aa0119705a17e775378c",
+    "block": "5159562",
+    "status": "success",
+    "gasUsed": "21000",
+    "at": "2026-12-08T02:06:14.615Z"
+  },
+  {
+    "label": "fund licensee with 1 tUSD8",
+    "hash": "0xe34e3286fc781cd1e788ecaf2e52f2ee85dc6313bfa79642dc8858dc5cdd9a02",
+    "block": "5159566",
+    "status": "success",
+    "gasUsed": "62383",
+    "at": "2026-12-08T02:06:19.105Z"
+  },
+  {
+    "label": "register \"q-day-and-your-keys\"",
+    "hash": "0x76f370c30a12b4232b21510375bf2f80b8886bc29a796c70679d1cc051109c70",
+    "block": "5159571",
+    "status": "success",
+    "gasUsed": "330775",
+    "at": "2026-12-08T02:06:23.524Z"
+  },
+  {
+    "label": "register \"harvest-now-forge-later\"",
+    "hash": "0x77a3b5a6d166bf3e1ab380565c6eb64719fc9457aedc546b3ffe7986225e5764",
+    "block": "5159575",
+    "status": "success",
+    "gasUsed": "251010",
+    "at": "2026-12-08T02:06:27.925Z"
+  },
+  {
+    "label": "register \"paying-machines\"",
+    "hash": "0x84d98daffcd3626ee1bcb2fe9c3340f5785bb735ca8dde9f448cf26750d161c4",
+    "block": "5159579",
+    "status": "success",
+    "gasUsed": "296527",
+    "at": "2026-12-08T02:06:32.299Z"
+  },
+  {
+    "label": "register \"who-licensed-this\"",
+    "hash": "0x894a0c300b12bf27605c1726fadbc3eee706c2c95293a260931902bd886945bf",
+    "block": "5159584",
+    "status": "success",
+    "gasUsed": "250950",
+    "at": "2026-12-08T02:06:36.715Z"
+  },
+  {
+    "label": "register \"premium-market-dataset\"",
+    "hash": "0xd7e3a485bf1d16f2cadf5c0793a3fd592588e5034928e3f4533f0eaf68889428",
+    "block": "5159588",
+    "status": "success",
+    "gasUsed": "268074",
+    "at": "2026-12-08T02:06:41.238Z"
+  },
+  {
+    "label": "seal \"q-day-and-your-keys\" with ML-DSA-65",
+    "hash": "0xc81ac37858e438d5220e0439a1133e8933911bad10d247256b0b99a291f5bb8e",
+    "block": "5159593",
+    "status": "success",
+    "gasUsed": "3837455",
+    "at": "2026-12-08T02:06:45.822Z"
+  },
+  {
+    "label": "licensee approves Tollgate",
+    "hash": "0x83c1e451feed74c1af37562fe472b2ecc2cd5f916c6057c17f30c5cd8d9848ea",
+    "block": "5159597",
+    "status": "success",
+    "gasUsed": "55580",
+    "at": "2026-12-08T02:06:50.365Z"
+  },
+  {
+    "label": "licensee deposits 0.6 tUSD8",
+    "hash": "0x7421862f59bf756a5cfa0d2f3ad723beaa0b85bc3fd2e9c70d146a3fd1b117c1",
+    "block": "5159601",
+    "status": "success",
+    "gasUsed": "92713",
+    "at": "2026-12-08T02:06:55.106Z"
+  },
+  {
+    "label": "grant agent a READ-only session (0.05 / 0.20 / 0.50)",
+    "hash": "0x860815d9372ff794049dddd84267e42761589883f67c7982c4bffc3fdf84d124",
+    "block": "5159606",
+    "status": "success",
+    "gasUsed": "95630",
+    "at": "2026-12-08T02:06:59.571Z"
+  },
+  {
+    "label": "allowlist The Ledger Review only",
+    "hash": "0xc1bfdad88a9bdf3a538c0e363b217cac4d5174bb59a82998a7d1047cf5de9272",
+    "block": "5159610",
+    "status": "success",
+    "gasUsed": "70978",
+    "at": "2026-12-08T02:07:04.042Z"
+  },
+  {
+    "label": "refused: ECDSA-only terms change on sealed \"q-day-and-your-keys\"",
+    "hash": "0xec1162983adbaed08d0280d83e19e7b5d2cc834b5f9c51a9fdf68d496f77f42b",
+    "block": "5160310",
+    "status": "reverted",
+    "reason": "WorkIsSealed",
+    "gasUsed": "29679",
+    "at": "2026-12-08T02:18:53.443Z"
+  },
+  {
+    "label": "ML-DSA-65 signed terms update on sealed \"q-day-and-your-keys\"",
+    "hash": "0x1f59437879f92c0c3e91a69055b8b289272d76fac81aa1eb83701f0bf00d3cd2",
+    "block": "5160315",
+    "status": "success",
+    "gasUsed": "3836616",
+    "at": "2026-12-08T02:18:58.115Z"
+  },
+  {
+    "label": "publisher shortens READ license of \"harvest-now-forge-later\" to 1 day",
+    "hash": "0x5fb01c1e3d7297fc62c71be85d72905d0c419c8abcdce511600551068bf96f2e",
+    "block": "5160320",
+    "status": "success",
+    "gasUsed": "67637",
+    "at": "2026-12-08T02:19:02.916Z"
+  },
+  {
+    "label": "publisher shortens READ license of \"paying-machines\" to 1 day",
+    "hash": "0x73cec94adc50045ad40da22ca6b56dbe9b042b6a2ff1220cddf618ff36568178",
+    "block": "5160324",
+    "status": "success",
+    "gasUsed": "73624",
+    "at": "2026-12-08T02:19:07.407Z"
+  },
+  {
+    "label": "publisher shortens READ license of \"who-licensed-this\" to 1 day",
+    "hash": "0x3a76f40b2e85041b6338e423b98abf41c353b70ad277b0b562ad1fb2c91676bc",
+    "block": "5160329",
+    "status": "success",
+    "gasUsed": "67577",
+    "at": "2026-12-08T02:19:11.827Z"
+  },
+  {
+    "label": "publisher shortens READ license of \"premium-market-dataset\" to 1 day",
+    "hash": "0x8307f4c657ce067f650063dd6c77377e2401cc8d373fbb9eedab4a9db0b4157d",
+    "block": "5160333",
+    "status": "success",
+    "gasUsed": "67601",
+    "at": "2026-12-08T02:19:16.232Z"
+  },
+  {
+    "label": "drill licensee approves",
+    "hash": "0x4707793af7c3c7ff1887fc27d3104997f6faa951917d67da3abcd89c1e01b7eb",
+    "block": "5160337",
+    "status": "success",
+    "gasUsed": "55580",
+    "at": "2026-12-08T02:19:20.685Z"
+  },
+  {
+    "label": "drill licensee deposits 0.1 tUSD8",
+    "hash": "0x85dcd5a797b54b9a7efc3481d87e8c6275ce9229b377088e93f1de293288b0c9",
+    "block": "5160342",
+    "status": "success",
+    "gasUsed": "75613",
+    "at": "2026-12-08T02:19:25.184Z"
+  },
+  {
+    "label": "drill allowlist: The Ledger Review only",
+    "hash": "0x7feca901b65e4024a61ffd949210b3c07de85c8c97bb367cb8fb5c8993cfeef0",
+    "block": "5160346",
+    "status": "success",
+    "gasUsed": "70978",
+    "at": "2026-12-08T02:19:29.564Z"
+  },
+  {
+    "label": "drill session: READ only, 0.05 per day",
+    "hash": "0x424cd91d4c5812b0338c00080552299291f97d3edcbed2fc084dde040f8a81c0",
+    "block": "5160350",
+    "status": "success",
+    "gasUsed": "95618",
+    "at": "2026-12-08T02:19:33.942Z"
+  },
+  {
+    "label": "refused: prompt-injected agent buys a TRAIN license",
+    "hash": "0x1b81d2f531f7648e20ce611a28c9b31d1101d90121d38d769dae5b7339051d2e",
+    "block": "5160355",
+    "status": "reverted",
+    "reason": "ScopeNotAllowed",
+    "gasUsed": "44251",
+    "at": "2026-12-08T02:19:38.337Z"
+  },
+  {
+    "label": "refused: agent lured to a publisher not on the allowlist",
+    "hash": "0x20a36d931a7e4324c6d907d1016d091624cf9ca71366374d84bb6367a39c7187",
+    "block": "5160359",
+    "status": "reverted",
+    "reason": "PublisherNotAllowed",
+    "gasUsed": "82441",
+    "at": "2026-12-08T02:19:42.750Z"
+  },
+  {
+    "label": "refused: price raised after the quote (stale terms)",
+    "hash": "0x633e090fdc6d669b5b7939399d81e4be8556271e7e488b052b0b1fd82aa0784d",
+    "block": "5160363",
+    "status": "reverted",
+    "reason": "TermsChanged",
+    "gasUsed": "75068",
+    "at": "2026-12-08T02:19:47.165Z"
+  },
+  {
+    "label": "refused: relayer edits a signed request (max price)",
+    "hash": "0x97f4cf63285f9bb23c291bc284e8a3fd3bff6093972059ebdf78e687c17ef06b",
+    "block": "5160368",
+    "status": "reverted",
+    "reason": "BadSignature",
+    "gasUsed": "36425",
+    "at": "2026-12-08T02:19:51.588Z"
+  },
+  {
+    "label": "drill license: READ \"harvest-now-forge-later\"",
+    "hash": "0x6ca92e5293558e2d08e329768bcc80fb5fd9d68adec2733e2f230bf1de51091e",
+    "block": "5160372",
+    "status": "success",
+    "gasUsed": "183876",
+    "at": "2026-12-08T02:19:56.005Z"
+  },
+  {
+    "label": "refused: relayer replays the same signed request",
+    "hash": "0x7ad55ba9d48aec62ae0cff019061b14b91e61b5aee268089ad85ee164300e2f5",
+    "block": "5160376",
+    "status": "reverted",
+    "reason": "RequestUsed",
+    "gasUsed": "46695",
+    "at": "2026-12-08T02:20:00.400Z"
+  },
+  {
+    "label": "drill license: READ \"paying-machines\" (daily spend now 0.05)",
+    "hash": "0x92ebbe6c21250b2405ae597c625778dad43a6f7df469b0b91dfd629258b5370e",
+    "block": "5160381",
+    "status": "success",
+    "gasUsed": "198293",
+    "at": "2026-12-08T02:20:04.856Z"
+  },
+  {
+    "label": "refused: third purchase passes the 0.05 daily cap",
+    "hash": "0x926f7cc289d13e8ff91e7c815a86bd2602692df255bb0c8d4ed47bc6fa31a2ee",
+    "block": "5160385",
+    "status": "reverted",
+    "reason": "DailyCapExceeded",
+    "gasUsed": "85351",
+    "at": "2026-12-08T02:20:09.430Z"
+  },
+  {
+    "label": "licensee revokes the agent's session",
+    "hash": "0x22061a8be22074f4613019162a4344091e28af293b846cdf87fb1a6ed4badd84",
+    "block": "5160390",
+    "status": "success",
+    "gasUsed": "30859",
+    "at": "2026-12-08T02:20:14.007Z"
+  },
+  {
+    "label": "refused: revoked agent tries again",
+    "hash": "0x9ae8d33dbeeadf2490f976249971d244ce56ea31d0f2795a6ed03539bc284e3d",
+    "block": "5160394",
+    "status": "reverted",
+    "reason": "NoSession",
+    "gasUsed": "41523",
+    "at": "2026-12-08T02:20:18.600Z"
+  },
+  {
+    "label": "refused: ECDSA-only transfer of a sealed work",
+    "hash": "0x161c83079f0cdc925d8c6822aacab652449f8a56adce94c098e64d27090fa932",
+    "block": "5160399",
+    "status": "reverted",
+    "reason": "WorkIsSealed",
+    "gasUsed": "29070",
+    "at": "2026-12-08T02:20:23.148Z"
+  }
+]

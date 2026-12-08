@@ -1,0 +1,7 @@
+[
+  { "slug": "q-day-and-your-keys", "publisher": "PUBLISHER", "coauthorBps": 2000, "price": ["20000", "0", "250000"], "duration": [86400, 0, 0], "seal": true },
+  { "slug": "harvest-now-forge-later", "publisher": "PUBLISHER", "coauthorBps": 0, "price": ["20000", "0", "250000"], "duration": [86400, 0, 0], "seal": false },
+  { "slug": "paying-machines", "publisher": "PUBLISHER", "coauthorBps": 2000, "price": ["30000", "0", "250000"], "duration": [86400, 0, 0], "seal": false },
+  { "slug": "who-licensed-this", "publisher": "PUBLISHER", "coauthorBps": 0, "price": ["20000", "0", "250000"], "duration": [86400, 0, 0], "seal": false },
+  { "slug": "premium-market-dataset", "publisher": "ROGUE_PUBLISHER", "coauthorBps": 0, "price": ["40000", "0", "900000"], "duration": [86400, 0, 0], "seal": false }
+]
