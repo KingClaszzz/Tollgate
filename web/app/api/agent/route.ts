@@ -2,7 +2,9 @@ import { runAgent, type Step } from "@/lib/agent";
 import { rateLimited } from "@/lib/server";
 
 export const dynamic = "force-dynamic";
-export const maxDuration = 60;
+export const maxDuration = 120;
+// Next to the Aevum RPC: from US regions its transaction calls time out.
+export const preferredRegion = "sin1";
 
 // One run at a time: the relayer signs sequential transactions and the agent spends real test funds.
 let busy = false;

@@ -30,7 +30,8 @@ export const addresses = {
 };
 export const deployBlock = BigInt(deployment.deployBlock);
 
-export const publicClient = createPublicClient({ chain: aevum, transport: http() });
+// 30 s: viem's 10 s default is too tight for the public testnet RPC under load.
+export const publicClient = createPublicClient({ chain: aevum, transport: http(undefined, { timeout: 30_000 }) });
 
 export const SCOPES = ["read", "quote", "train"] as const;
 export type Scope = 0 | 1 | 2;

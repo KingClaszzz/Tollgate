@@ -38,7 +38,7 @@ export const works: Work[] = catalog.map((c) => {
 export const workBySlug = (slug: string) => works.find((w) => w.slug === slug);
 
 export const relayer = () =>
-  createWalletClient({ account: privateKeyToAccount(process.env.RELAYER_KEY as Hex), chain: aevum, transport: http() });
+  createWalletClient({ account: privateKeyToAccount(process.env.RELAYER_KEY as Hex), chain: aevum, transport: http(undefined, { timeout: 30_000 }) });
 
 export type LicenseEvent = {
   licensee: Address;

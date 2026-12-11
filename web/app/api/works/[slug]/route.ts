@@ -21,6 +21,9 @@ import {
 import { rateLimited, relayer, workBySlug, type Work } from "@/lib/server";
 
 export const dynamic = "force-dynamic";
+export const maxDuration = 60;
+// Next to the Aevum RPC: from US regions its transaction calls time out.
+export const preferredRegion = "sin1";
 
 const MAX_HEADER = 4096;
 const ACCESS_TTL = 60;
