@@ -31,7 +31,7 @@ Explorer: https://explorer-test.qday.info
 
 ## Utility (15)
 
-Five licenses issued on-chain for 0.11 tUSD8 in total:
+Eight licenses issued on-chain for 0.17 tUSD8 in total:
 
 | Work | Price | Gas | Tx |
 |---|---|---|---|
@@ -40,8 +40,11 @@ Five licenses issued on-chain for 0.11 tUSD8 in total:
 | #1 Q-Day and your keys (demo agent) | 0.02 | 181,205 | [`0x530794ee…`](https://explorer-test.qday.info/tx/0x530794ee0e5e21fb712bcad21686416f5ba9e9201f6c2455bac722553b301883) |
 | #2 Harvest now, forge later (demo agent) | 0.02 | 166,776 | [`0x135c476e…`](https://explorer-test.qday.info/tx/0x135c476e4f14b4b5ad1688ab442607af8770608c4018515b51d0f4eb1dde4a20) |
 | #4 Who licensed this? (demo agent) | 0.02 | 166,776 | [`0x891762ea…`](https://explorer-test.qday.info/tx/0x891762eafda539498893fbc41960650ba7ce320f3c320557d059b2540ce6f56d) |
+| #1 Q-Day and your keys (demo agent, 9 Dec) | 0.02 | 164,361 | [`0xf72cb57b…`](https://explorer-test.qday.info/tx/0xf72cb57b8b02dce28b8d2bb3325e45ceea51284181267cc73fb4f9cdaa586790) |
+| #2 Harvest now, forge later (demo agent, 9 Dec) | 0.02 | 149,676 | [`0x10317603…`](https://explorer-test.qday.info/tx/0x10317603ad168acb2b2b3062b8001f87f8722c1639415c0d406085103050df09) |
+| #4 Who licensed this? (demo agent, 9 Dec) | 0.02 | 149,688 | [`0xa62e80ab…`](https://explorer-test.qday.info/tx/0xa62e80ab837b62aaa794e474e70686167e751fadf816d27937525540d1075764) |
 
-Works #1 and #3 pay a 20% co-author split in the same transaction. READ licenses last one day, so new licenses keep appearing as people run the demo; the home page reads the current list from the chain.
+Works #1 and #3 pay a 20% co-author split in the same transaction. The 9 Dec licenses renew ones that had expired, so their storage slot was already set and they cost less gas. READ licenses last one day, so new licenses keep appearing as people run the demo; the home page reads the current list from the chain.
 
 ## Safety (15)
 

@@ -11,3 +11,5 @@ contracts/broadcast/*/31337/
 .vercel
 contracts/broadcast/**/*.lock
 *.tsbuildinfo
+*.m4a
+*.wav

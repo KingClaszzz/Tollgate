@@ -180,14 +180,14 @@ Every transaction below is in `evidence/aevum.json`, with its hash, block, statu
 
 | Action | Gas |
 |---|---|
-| Settle a license, including split payouts | 166,776 to 198,293 |
+| Settle a license, including split payouts | 149,676 to 198,293 |
 | Seal a work (one ML-DSA-65 verification) | 3,837,455 |
 | Update sealed terms (one ML-DSA-65 verification) | 3,836,616 |
 | Grant a session | 95,630 |
 
 **Tests.** 57 unit and fuzz tests, 3 fork tests that pay with the real tUSD8 on Aevum through both the agent path and the gasless EIP-3009 path, and the 57 upstream ML-DSA-65 vectors. A script checks the compiled contracts for Cancun-only opcodes and finds none.
 
-**Live licenses.** At the time of writing, five licenses have been issued for a total of 0.11 tUSD8, two from the drills and three from the demo agent answering a research question. The site reads the current count from the chain.
+**Live licenses.** At the time of writing, eight licenses have been issued for a total of 0.17 tUSD8, two from the drills and six from the demo agent answering a research question. The site reads the current count from the chain.
 
 ## 9. Limits
 

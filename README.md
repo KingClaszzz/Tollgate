@@ -156,7 +156,7 @@ How it compares with what publishers use today:
 
 All on Aevum testnet (chain 44005). The full list, mapped to the judging criteria, is in [docs/EVIDENCE.md](docs/EVIDENCE.md).
 
-- **Five licenses paid**, 0.11 tUSD8 in total, two of them with a 20% co-author split, including three bought by the demo agent while answering a question. Settling a license costs 166,776 to 198,293 gas.
+- **Eight licenses paid**, 0.17 tUSD8 in total, three of them with a 20% co-author split, including six bought by the demo agent while answering a question. Settling a license costs 149,676 to 198,293 gas.
 - **Nine attacks refused and mined** with their revert reasons: prompt-injected TRAIN purchase (`ScopeNotAllowed`), unapproved publisher (`PublisherNotAllowed`), price changed after the quote (`TermsChanged`), edited request (`BadSignature`), replay (`RequestUsed`), over the daily cap (`DailyCapExceeded`), revoked agent (`NoSession`), and an ECDSA-only reprice and transfer of a sealed work (`WorkIsSealed`).
 - **ML-DSA-65 on-chain**: one seal ([tx](https://explorer-test.qday.info/tx/0xc81ac37858e438d5220e0439a1133e8933911bad10d247256b0b99a291f5bb8e), 3,837,455 gas) and one sealed terms update ([tx](https://explorer-test.qday.info/tx/0x1f59437879f92c0c3e91a69055b8b289272d76fac81aa1eb83701f0bf00d3cd2), 3,836,616 gas).
 - **Tests**: 57 unit and fuzz tests, 3 fork tests against live Aevum with the real tUSD8, and the 57 upstream ML-DSA-65 vectors (15 valid, 42 invalid) through the pinned verifier.
