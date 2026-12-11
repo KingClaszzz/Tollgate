@@ -31,7 +31,7 @@ Explorer: https://explorer-test.qday.info
 
 ## Utility (15)
 
-Eight licenses issued on-chain for 0.17 tUSD8 in total:
+Eleven licenses issued on-chain by 11 Dec, for 0.23 tUSD8 in total:
 
 | Work | Price | Gas | Tx |
 |---|---|---|---|
@@ -43,8 +43,11 @@ Eight licenses issued on-chain for 0.17 tUSD8 in total:
 | #1 Q-Day and your keys (demo agent, 9 Dec) | 0.02 | 164,361 | [`0xf72cb57b…`](https://explorer-test.qday.info/tx/0xf72cb57b8b02dce28b8d2bb3325e45ceea51284181267cc73fb4f9cdaa586790) |
 | #2 Harvest now, forge later (demo agent, 9 Dec) | 0.02 | 149,676 | [`0x10317603…`](https://explorer-test.qday.info/tx/0x10317603ad168acb2b2b3062b8001f87f8722c1639415c0d406085103050df09) |
 | #4 Who licensed this? (demo agent, 9 Dec) | 0.02 | 149,688 | [`0xa62e80ab…`](https://explorer-test.qday.info/tx/0xa62e80ab837b62aaa794e474e70686167e751fadf816d27937525540d1075764) |
+| #1 Q-Day and your keys (deployed site, 11 Dec) | 0.02 | 164,361 | [`0xef7f1e88…`](https://explorer-test.qday.info/tx/0xef7f1e883e24e9463517b9d056cd024dac7315e25084d19003676f219aa5484c) |
+| #2 Harvest now, forge later (deployed site, 11 Dec) | 0.02 | 149,676 | [`0xa3a5e269…`](https://explorer-test.qday.info/tx/0xa3a5e269cb3b1a47d5e1bc82d56a8c8e79f85171fb21e408975913d448932eb9) |
+| #4 Who licensed this? (deployed site, 11 Dec) | 0.02 | 149,688 | [`0xbaac8945…`](https://explorer-test.qday.info/tx/0xbaac89453c4196346e49b77b27726e61691129db0dfc4a14677ab910c1f45d1c) |
 
-Works #1 and #3 pay a 20% co-author split in the same transaction. The 9 Dec licenses renew ones that had expired, so their storage slot was already set and they cost less gas. READ licenses last one day, so new licenses keep appearing as people run the demo; the home page reads the current list from the chain.
+Works #1 and #3 pay a 20% co-author split in the same transaction. The 9 and 11 Dec licenses renew ones that had expired, so their storage slot was already set and they cost less gas. READ licenses last one day, so new licenses keep appearing as people run the demo; the home page reads the current list from the chain.
 
 ## Safety (15)
 

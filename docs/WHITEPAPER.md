@@ -187,7 +187,7 @@ Every transaction below is in `evidence/aevum.json`, with its hash, block, statu
 
 **Tests.** 57 unit and fuzz tests, 3 fork tests that pay with the real tUSD8 on Aevum through both the agent path and the gasless EIP-3009 path, and the 57 upstream ML-DSA-65 vectors. A script checks the compiled contracts for Cancun-only opcodes and finds none.
 
-**Live licenses.** At the time of writing, eight licenses have been issued for a total of 0.17 tUSD8, two from the drills and six from the demo agent answering a research question. The site reads the current count from the chain.
+**Live licenses.** At the time of writing, eleven licenses have been issued for a total of 0.23 tUSD8, two from the drills and nine from the demo agent answering a research question. The site reads the current count from the chain.
 
 ## 9. Limits
 
